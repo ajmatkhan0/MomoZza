@@ -32,6 +32,12 @@
     <changefreq>monthly</changefreq>
   </url>
 
+  <url>
+    <loc>https://www.swiggy.com</loc>
+    <priority>0.70</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
 =======
   <url>
     <loc>https://momozza.netlify.app/</loc>
