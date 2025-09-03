@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import "./Contact.css";
+import { HelmetProvider } from "react-helmet-async";
 
 function Contact() {
   return (

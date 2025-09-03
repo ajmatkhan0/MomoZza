@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import "./Menu.css";
+import { HelmetProvider } from "react-helmet-async";
 
 function Menu() {
   const [selectedItem, setSelectedItem] = useState(null);
